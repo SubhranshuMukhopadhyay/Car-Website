@@ -1,0 +1,13 @@
+<div class="flex flex-row lg:pt-5 md:pt-5 pt-3 md:pl-0 pl-1">
+    <div class="lg:ml-50 md:ml-10 lg:mr-100 md:mr-60 md:block hidden">AVENTADOR</div>
+    <div>
+        <ul class="flex flex-row md:ml-0 ml-4 lg:gap-20 md:gap-10 gap-4 md:text-base text-xs">
+            <li><a routerLink="/" class="homelink hover:cursor-pointer underline" (click)="underlinedhome()">Home</a></li>
+            <li><a routerLink="/about" class="aboutlink hover:cursor-pointer hover:underline" (click)="underlinedabout()">About</a></li>
+            <li><a routerLink="/models" class="modelslink hover:cursor-pointer hover:underline" (click)="underlinedmodels()">Models</a></li>
+            <li><a routerLink="/information" class="informationlink hover:cursor-pointer hover:underline" (click)="underlinedinformation()">Information</a></li>
+            <li><a routerLink="/contact" class="contactlink hover:cursor-pointer hover:underline" (click)="underlinedcontact()">Contact</a></li>
+        </ul>
+    </div>
+</div>
+<router-outlet></router-outlet>
